@@ -18,5 +18,5 @@
 ![Trophies](https://github-profile-trophy.vercel.app/?username=htoo&theme=onedark)
 
 ## 🔗 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/htoo-yan-naing-kyaw-830033176/))
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-brightgreen)]([https://yourwebsite.com](https://htooyannaingkyaw.github.io/portfolio/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/htoo-yan-naing-kyaw-830033176/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-brightgreen)](https://htooyannaingkyaw.github.io/portfolio/)
